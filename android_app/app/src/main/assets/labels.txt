@@ -1,0 +1,16 @@
+fresh_carrot
+fresh_chilli
+fresh_eggplant
+fresh_onion
+fresh_pepper
+fresh_potato
+fresh_pumpkin
+fresh_zucchini
+rotten_carrot
+rotten_chilli
+rotten_eggplant
+rotten_onion
+rotten_pepper
+rotten_potato
+rotten_pumpkin
+rotten_zucchini
